@@ -1,0 +1,123 @@
+# 1. Leia 5 números inteiros e armazene em uma lista
+numeros = []
+for i in range(5):
+    num = int(input(f"Digite o {i+1}º número inteiro: "))
+    numeros.append(num)
+print("Lista de números:", numeros)
+
+# 2. Leia 10 números reais e mostre-os na ordem inversa
+numeros = []
+for i in range(10):
+    num = float(input(f"Digite o {i+1}º número real: "))
+    numeros.append(num)
+print("Ordem inversa:", numeros[::-1])
+
+# 3. Leia 40 notas, mostre as notas e a média
+notas = []
+for i in range(40):
+    nota = float(input(f"Digite a {i+1}ª nota: "))
+    notas.append(nota)
+media = sum(notas) / len(notas)
+print("Notas:", notas)
+print("Média:", media)
+
+# 4. Leia 20 inteiros, separe pares e ímpares
+numeros = []
+pares = []
+impares = []
+
+for i in range(20):
+    num = int(input(f"Digite o {i+1}º número: "))
+    numeros.append(num)
+    if num % 2 == 0:
+        pares.append(num)
+    else:
+        impares.append(num)
+
+print("Todos:", numeros)
+print("Pares:", pares)
+print("Ímpares:", impares)
+
+# 5. Notas de 10 alunos, calcule médias e conte ≥ 7.0
+medias = []
+for i in range(10):
+    soma = 0
+    for j in range(4):
+        nota = float(input(f"Aluno {i+1} - Nota {j+1}: "))
+        soma += nota
+    media = soma / 4
+    medias.append(media)
+
+aprovados = sum(1 for m in medias if m >= 7)
+print("Médias:", medias)
+print("Alunos com média ≥ 7.0:", aprovados)
+
+# 6. Leia 50 inteiros, mostre soma, multiplicação e os números
+numeros = []
+multiplicacao = 1
+
+for i in range(50):
+    num = int(input(f"Digite o {i+1}º número: "))
+    numeros.append(num)
+    multiplicacao *= num
+
+soma = sum(numeros)
+print("Números:", numeros)
+print("Soma:", soma)
+print("Multiplicação:", multiplicacao)
+
+# 7. Idade e altura de 10 pessoas, mostre idade da mais alta
+idades = []
+alturas = []
+
+for i in range(10):
+    idade = int(input(f"Idade da {i+1}ª pessoa: "))
+    altura = float(input(f"Altura da {i+1}ª pessoa: "))
+    idades.append(idade)
+    alturas.append(altura)
+
+maior_altura = max(alturas)
+indice = alturas.index(maior_altura)
+print("Idade da pessoa mais alta:", idades[indice])
+
+# 8. Soma dos quadrados dos elementos da lista A
+A = []
+for i in range(10):
+    num = int(input(f"Digite o {i+1}º número: "))
+    A.append(num)
+
+soma_quadrados = sum(x**2 for x in A)
+print("Soma dos quadrados:", soma_quadrados)
+
+# 9. Intercale duas listas de 10 elementos cada em uma de 20
+A = []
+B = []
+
+for i in range(10):
+    A.append(int(input(f"A[{i}]: ")))
+for i in range(10):
+    B.append(int(input(f"B[{i}]: ")))
+
+C = []
+for i in range(10):
+    C.append(A[i])
+    C.append(B[i])
+
+print("Lista intercalada:", C)
+
+# 10. Altere o anterior, intercalando com ponto final
+A = []
+B = []
+
+for i in range(10):
+    A.append(int(input(f"A[{i}]: ")))
+for i in range(10):
+    B.append(int(input(f"B[{i}]: ")))
+
+C = []
+for i in range(10):
+    C.append(A[i])
+    C.append(B[i])
+    C.append('.')
+
+print("Lista intercalada com '.':", C)
